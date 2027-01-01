@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base}}/properti.php"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: '{"judul":"Rumah Uji","tipe":"Rumah","lokasi":"Karawang","harga":500000000,"luas":100,"deskripsi":"Uji"}'
+scripts:
+  - type: afterResponse
+    code: pm.collectionVariables.set('id', pm.response.json().data.id);
+order: 8000

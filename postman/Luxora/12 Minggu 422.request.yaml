@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base}}/survei.php"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: '{"id_properti":1,"nama":"Uji","telepon":"081234567890","email":"uji@example.com","tanggal_survei":"2027-01-10","pesan":""}'
+order: 13000

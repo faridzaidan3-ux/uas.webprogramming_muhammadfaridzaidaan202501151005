@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{base}}/survei.php"
+method: GET
+headers:
+  Authorization: Bearer {{token}}
+order: 16000

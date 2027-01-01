@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base}}/survei.php"
+method: GET
+order: 15000

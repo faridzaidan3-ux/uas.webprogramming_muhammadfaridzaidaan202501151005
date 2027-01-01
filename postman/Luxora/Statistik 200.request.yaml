@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base}}/statistik.php"
+method: GET
+order: 17000

@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base}}/properti.php?id=9999"
+method: GET
+order: 3000

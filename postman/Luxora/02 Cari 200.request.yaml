@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base}}/properti.php?q=rumah&page=1&per_page=2"
+method: GET
+order: 2000

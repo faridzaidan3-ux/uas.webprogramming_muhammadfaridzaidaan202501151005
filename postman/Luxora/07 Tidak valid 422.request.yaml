@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{base}}/properti.php"
+method: POST
+headers:
+  Authorization: Bearer {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: "{}"
+order: 7000
